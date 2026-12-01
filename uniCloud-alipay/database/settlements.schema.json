@@ -1,0 +1,21 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "结算单 ID" },
+    "trip_id": { "description": "行程 ID" },
+    "items": { "description": "转账明细 [{id,from,from_nickname,to,to_nickname,amount_fen,cleared,cleared_at,cleared_by}]" },
+    "version": { "description": "结算单版本号" },
+    "all_cleared": { "description": "是否全部已结清（R9）" },
+    "void": { "description": "是否作废（新增账单后置为 true）" },
+    "created_by": { "description": "发起人 openid" },
+    "created_at": { "description": "创建时间" },
+    "updated_at": { "description": "更新时间" }
+  }
+}

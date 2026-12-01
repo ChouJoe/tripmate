@@ -1,0 +1,11 @@
+{
+  "dcloudAppid": "__UNI__1BB560B",
+  "mp-weixin": {
+    "appid": "wx48a2ae0066017cfd",
+    "appsecret": "acd7efa808a05154081cd5ebf13d8ce5"
+  },
+  "tokenSecret": "trival-mate-jwt-secret-2026",
+  "tokenExpiresIn": 259200,
+  "tokenExpiresThreshold": 600,
+  "passwordSecret": "trival-mate-pwd-secret-2026"
+}

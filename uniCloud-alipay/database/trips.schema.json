@@ -1,0 +1,31 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "行程 ID" },
+    "code": { "description": "8位短码，用于分享 scene" },
+    "name": { "description": "旅行名称" },
+    "cover": { "description": "封面(fileID)" },
+    "destination": { "description": "目的地" },
+    "start_date": { "description": "开始日期(YYYY-MM-DD)" },
+    "end_date": { "description": "结束日期(YYYY-MM-DD)" },
+    "note": { "description": "一句话备注" },
+    "status": { "description": "active | ended" },
+    "cleared_at": { "description": "结算时间戳，0=未结清（R9）" },
+    "active_settlement_id": { "description": "当前有效结算单 ID，空=无" },
+    "owner": { "description": "发起人 openid" },
+    "start_at": { "description": "开始日期 00:00（北京时间）的时间戳" },
+    "attendance_deadline": { "description": "到场确认截止时间戳（start_at + 48h）" },
+    "attendance_confirmed_at": { "description": "到场名单确认时间戳，0=未确认" },
+    "attendance_confirmed_by": { "description": "确认人 openid 或 system" },
+    "pigeon_evaluated_at": { "description": "守约/咕咕已结算时间戳，0=未结算" },
+    "created_at": { "description": "创建时间" },
+    "updated_at": { "description": "更新时间" }
+  }
+}

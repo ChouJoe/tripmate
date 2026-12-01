@@ -1,0 +1,28 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "账单 ID（客户端 uuid，幂等）" },
+    "trip_id": { "description": "行程 ID" },
+    "category": { "description": "分类 key：food/transport/hotel/ticket/shopping/other" },
+    "name": { "description": "消费名称" },
+    "amount_fen": { "description": "金额（分，整数）" },
+    "payer": { "description": "付款人 openid" },
+    "split_mode": { "description": "average | custom | shares（R7，shares 为按份额分摊）" },
+    "split_openids": { "description": "参与分摊成员 openid 数组" },
+    "share_counts": { "description": "按份额分摊时各成员份数 { openid: number }" },
+    "participant_count": { "description": "实际分摊金额大于 0 的成员数" },
+    "bill_time": { "description": "记账时间戳" },
+    "note": { "description": "备注" },
+    "record_by": { "description": "记录人 openid" },
+    "deleted": { "description": "软删除标记（R10）" },
+    "created_at": { "description": "创建时间" },
+    "updated_at": { "description": "更新时间" }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "ID" },
+    "trip_id": { "description": "行程 ID" },
+    "type": { "description": "sight/hotel/transport/food/other" },
+    "title": { "description": "计划标题" },
+    "plan_time": { "description": "计划时间戳" },
+    "location": { "description": "地点" },
+    "note": { "description": "备注" },
+    "created_by": { "description": "创建人 openid" },
+    "created_at": { "description": "创建时间" }
+  }
+}

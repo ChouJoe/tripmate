@@ -1,0 +1,25 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "用户 openid" },
+    "joined": { "description": "加入过的行程数（旅行履历）" },
+    "rawFlake": { "description": "原始咕咕次数（事件不可变）" },
+    "onTime": { "description": "守约次数" },
+    "decided": { "description": "已决定次数 = rawFlake + onTime" },
+    "streak": { "description": "当前连续守约次数（0/1）" },
+    "forgiven": { "description": "已洗白档数" },
+    "rawStage": { "description": "原始咕咕形态索引，-1=无" },
+    "effectiveStage": { "description": "洗白后的有效形态索引，-1=无" },
+    "titleStage": { "description": "守约称号索引，-1=待出发" },
+    "titleMode": { "description": "positive | negative（称号覆盖状态，用于防抖）" },
+    "flakeRate": { "description": "原始鸽率 rawFlake / decided" },
+    "updated_at": { "description": "更新时间" }
+  }
+}

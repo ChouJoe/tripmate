@@ -1,0 +1,20 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "ID" },
+    "trip_id": { "description": "行程 ID" },
+    "openid": { "description": "成员 openid" },
+    "role": { "description": "initiator | member（R4）" },
+    "joined_at": { "description": "加入时间" },
+    "quit_requested_at": { "description": "咕咕申请时间戳，0/空 表示无待处理申请" },
+    "quit_reviewed_at": { "description": "最近一次咕咕处理时间戳" },
+    "quit_review_result": { "description": "approved | rejected | 空" }
+  }
+}

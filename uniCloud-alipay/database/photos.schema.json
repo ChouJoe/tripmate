@@ -1,0 +1,22 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "照片 ID" },
+    "trip_id": { "description": "行程 ID" },
+    "file_id": { "description": "云存储 fileID" },
+    "bill_id": { "description": "关联账单 ID，空=未关联（R11 一对一）" },
+    "upload_by": { "description": "上传人 openid" },
+    "shot_at": { "description": "拍摄/上传时间" },
+    "width": { "description": "宽度" },
+    "height": { "description": "高度" },
+    "created_at": { "description": "创建时间" },
+    "updated_at": { "description": "更新时间" }
+  }
+}

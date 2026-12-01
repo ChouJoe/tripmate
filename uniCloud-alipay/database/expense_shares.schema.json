@@ -1,0 +1,17 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "ID" },
+    "expense_id": { "description": "账单 ID" },
+    "trip_id": { "description": "行程 ID" },
+    "openid": { "description": "分摊人 openid" },
+    "amount_fen": { "description": "分摊金额（分）" }
+  }
+}

@@ -1,0 +1,23 @@
+@import '@/uni_modules/uni-scss/variables.scss';
+
+/* ===== 账游记 design tokens（依据 PD §3 视觉规范） ===== */
+$tm-primary: #FF8A5B;        // 主色 · CTA/金额高亮
+$tm-primary-pressed: #C75B32; // 主色按下（Figma Pressed）
+$tm-primary-soft: #FFF1E9;
+$tm-coral: #FF6B6B;           // 辅助色 · 应付
+$tm-coral-soft: #FFEDED;
+$tm-green: #38A169;           // 应收绿
+$tm-green-soft: #E7F5EC;
+$tm-grey: #A3A3A3;            // 已结清/中性灰
+$tm-bg: #FAF8F5;              // 米白背景
+$tm-card: #FFFFFF;
+$tm-text: #242424;
+$tm-text-2: #858585;
+$tm-divider: #EFECE8;
+
+$tm-radius-xl: 32rpx;         // 卡片 16px
+$tm-radius-lg: 28rpx;
+$tm-radius: 24rpx;            // 按钮 12px
+$tm-radius-sm: 20rpx;         // 按钮 10px
+
+$tm-font-amount: 800;

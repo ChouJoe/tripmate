@@ -1,0 +1,23 @@
+{
+  "bsonType": "object",
+  "required": ["trip_id", "date", "name", "source"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "ID" },
+    "trip_id": { "description": "旅行 ID" },
+    "date": { "description": "日期(YYYY-MM-DD)，对应行程中的某一天" },
+    "name": { "description": "目的地名称（manual=手动指定；dismissed=忽略的自动识别城市）" },
+    "adcode": { "description": "高德行政区划编码（6 位，可为空）" },
+    "source": { "description": "manual | dismissed" },
+    "created_by": { "description": "创建人 openid" },
+    "created_at": { "description": "创建时间戳" }
+  },
+  "indexes": [
+    { "IndexName": "idx_trip_date", "MgoKeySchema": { "MgoIndexKeys": [{ "Name": "trip_id", "Direction": "1" }, { "Name": "date", "Direction": "1" }] } }
+  ]
+}

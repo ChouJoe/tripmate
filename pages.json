@@ -1,0 +1,119 @@
+{
+	"pages": [{
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarTitleText": "我的旅行"
+		}
+	}, {
+		"path": "pages/trip/create",
+		"style": {
+			"navigationBarTitleText": "创建旅行"
+		}
+	}, {
+		"path": "pages/trip/join",
+		"style": {
+			"navigationBarTitleText": "加入旅行"
+		}
+	}, {
+		"path": "pages/trip/join-code",
+		"style": {
+			"navigationBarTitleText": "输入邀请码"
+		}
+	}, {
+		"path": "pages/trip/create-success",
+		"style": {
+			"navigationBarTitleText": "创建成功"
+		}
+	}, {
+		"path": "pages/trip/detail",
+		"style": {
+			"navigationBarTitleText": "旅行详情",
+			"enablePullDownRefresh": true
+		}
+	}, {
+		"path": "pages/trip/edit",
+		"style": {
+			"navigationBarTitleText": "编辑旅行"
+		}
+	}, {
+		"path": "pages/trip/members",
+		"style": {
+			"navigationBarTitleText": "成员管理"
+		}
+	}, {
+		"path": "pages/trip/settle",
+		"style": {
+			"navigationBarTitleText": "AA 结算"
+		}
+	}, {
+		"path": "pages/trip/summary",
+		"style": {
+			"navigationBarTitleText": "旅行总结"
+		}
+	}, {
+		"path": "pages/bill/add",
+		"style": {
+			"navigationBarTitleText": "记一笔"
+		}
+	}, {
+		"path": "pages/bill/detail",
+		"style": {
+			"navigationBarTitleText": "账单详情"
+		}
+	}, {
+		"path": "pages/photo/detail",
+		"style": {
+			"navigationBarTitleText": "照片详情"
+		}
+	}, {
+		"path": "pages/mine/mine",
+		"style": {
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/mine/travel",
+		"style": {
+			"navigationBarTitleText": "旅行足迹"
+		}
+	}],
+	"globalStyle": {
+		"navigationStyle": "custom",
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "账游记",
+		"navigationBarBackgroundColor": "#FAF8F5",
+		"backgroundColor": "#FAF8F5",
+		"app-plus": {
+			"background": "#FAF8F5"
+		}
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^tm-button$": "@/components/base/tm-button.vue",
+			"^tm-calendar$": "@/components/base/tm-calendar.vue",
+			"^tm-date-picker$": "@/components/base/tm-date-picker.vue",
+			"^tm-profile-sheet$": "@/components/base/tm-profile-sheet.vue",
+			"^tm-sheet$": "@/components/base/tm-sheet.vue",
+			"^tm-member-picker$": "@/components/base/tm-member-picker.vue",
+			"^tm-skeleton$": "@/components/base/tm-skeleton.vue",
+			"^tm-(.*)$": "@/components/tm-$1.vue"
+		}
+	},
+	"tabBar": {
+		"color": "#858585",
+		"selectedColor": "#FF8A5B",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "black",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"text": "旅行",
+			"iconPath": "static/tabbar/trip.png",
+			"selectedIconPath": "static/tabbar/trip-active.png"
+		}, {
+			"pagePath": "pages/mine/mine",
+			"text": "我的",
+			"iconPath": "static/tabbar/mine.png",
+			"selectedIconPath": "static/tabbar/mine-active.png"
+		}]
+	}
+}

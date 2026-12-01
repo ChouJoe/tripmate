@@ -1,0 +1,44 @@
+{
+  "bsonType": "object",
+  "required": [
+    "key",
+    "expire_at"
+  ],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID"
+    },
+    "key": {
+      "description": "缓存键：地点名 | 地点名@锚定adcode | anchor|目的地 | city|城市名"
+    },
+    "value": {
+      "description": "{ adcode, label, location? } 或 { adcode, cityName, name, location? }（锚点）或 { unresolved: true }（负缓存）；location 为 \"lng,lat\"，供 Open-Meteo 补位使用"
+    },
+    "expire_at": {
+      "description": "过期时间戳（7 天）"
+    },
+    "updated_at": {
+      "description": "更新时间戳"
+    }
+  },
+  "indexes": [
+    {
+      "IndexName": "uk_key",
+      "MgoKeySchema": {
+        "MgoIndexKeys": [
+          {
+            "Name": "key",
+            "Direction": "1"
+          }
+        ]
+      },
+      "IsUnique": true
+    }
+  ]
+}

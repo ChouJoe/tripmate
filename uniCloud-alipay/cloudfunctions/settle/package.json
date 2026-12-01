@@ -1,0 +1,9 @@
+{
+  "name": "settle",
+  "version": "1.0.0",
+  "description": "AA 结算（最少转账 / 标记已结清）",
+  "dependencies": {
+    "uni-id-common": "file:../../../uni_modules/uni-id-common/uniCloud/cloudfunctions/common/uni-id-common",
+    "uni-config-center": "file:../../../uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "mock",
+  "version": "1.0.0",
+  "description": "dev 专用 mock 数据生成（上线前删除）",
+  "dependencies": {
+    "uni-id-common": "file:../../../uni_modules/uni-id-common/uniCloud/cloudfunctions/common/uni-id-common",
+    "uni-config-center": "file:../../../uni_modules/uni-config-center/uniCloud/cloudfunctions/common/uni-config-center"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "幂等 ID：joined_{trip}_{openid} / outcome_{trip}_{openid} / outcome_{trip}_{openid}_r{at}_{rand}（评估后覆盖） / transfer_{trip}_{at}_{to}" },
+    "trip_id": { "description": "行程 ID" },
+    "openid": { "description": "用户 openid" },
+    "trip_name": { "description": "行程名称快照，行程删除后仍可展示" },
+    "type": { "description": "joined | outcome | transfer" },
+    "outcome": { "description": "on_time | flake | 空" },
+    "source": { "description": "join | attendance | attendance_initiator | attendance_default | quit_approved | removed | no_show | initiator_left | transfer | successor_random" },
+    "operator": { "description": "操作人 openid 或 system" },
+    "trip_start_at": { "description": "行程开始时间戳（北京时间当天 0 点），用于统计排序" },
+    "at": { "description": "事件产生时间戳" }
+  }
+}

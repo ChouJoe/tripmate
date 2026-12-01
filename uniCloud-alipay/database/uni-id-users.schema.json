@@ -1,0 +1,21 @@
+{
+  "bsonType": "object",
+  "required": [],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "用户 ID（uni-id uid）" },
+    "wx_openid": { "description": "微信 openid（业务表以该值作为成员标识）" },
+    "wx_session_key": { "description": "微信 session_key" },
+    "nickname": { "description": "昵称（旅伴+随机后缀兜底）" },
+    "avatar": { "description": "头像(fileID)" },
+    "register_date": { "description": "注册时间" },
+    "register_ip": { "description": "注册 IP" },
+    "last_login_date": { "description": "最近登录时间" },
+    "updated_at": { "description": "更新时间" }
+  }
+}

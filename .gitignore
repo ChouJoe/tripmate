@@ -1,0 +1,21 @@
+# Secrets and local credentials
+private.*.key
+uniCloud-alipay/cloudfunctions/**/amap/config.json
+*.pem
+*.p12
+*.pfx
+
+# Generated build output
+dist/
+unpackage/
+
+# Local/editor/system files
+.DS_Store
+.hbuilderx/
+*.log
+*.tmp
+*.bak
+
+# Local archives and design previews
+*.zip
+*.psd
